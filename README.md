@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="https://yelon.dev"><img src="https://img.shields.io/badge/yelon.dev-07070d?style=for-the-badge&logo=googlechrome&logoColor=00f0ff" alt="yelon.dev"></a>
-  <a href="https://yelon.dev/Wiktor_Jelen_CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-07070d?style=for-the-badge&logo=readdotcv&logoColor=00ff9d&labelColor=07070d&color=1c1c30" alt="CV (PDF)"></a>
   <a href="https://www.linkedin.com/in/yelon/"><img src="https://img.shields.io/badge/LinkedIn-yelon-07070d?style=for-the-badge&labelColor=07070d&color=1c1c30" alt="LinkedIn"></a>
   <a href="mailto:root@yelon.dev"><img src="https://img.shields.io/badge/root@yelon.dev-07070d?style=for-the-badge&logo=minutemailer&logoColor=ff00a0" alt="Email root@yelon.dev"></a>
 </p>
